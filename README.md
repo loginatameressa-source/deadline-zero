@@ -56,6 +56,7 @@ DEADLINE ZERO is a web-based academic productivity and collaboration platform de
 
 
 
+
 ## 4. Who owns what
 
 
@@ -176,3 +177,39 @@ npm run dev
 ```
 
 The app runs on [the address `npm run dev` prints, e.g. http://localhost:5173].
+
+
+
+
+## 7. Implemented Use Cases
+
+### 7.1 Registration and Login — Fayrouz Yasser (Use Case 1)
+
+**Description:** Implemented user registration and authentication for DEADLINE ZERO.
+
+**Features implemented:**
+- User registration using name, email, and password.
+- Password hashing using bcrypt before storing users in MongoDB.
+- User login using email and password.
+- JWT generation upon successful registration and login.
+- Protected profile endpoint (`GET /api/auth/me`) using JWT authentication.
+- Duplicate email prevention.
+- Invalid login credentials are rejected.
+- User logout through the frontend.
+
+**Technologies used:**
+- React and Vite (frontend).
+- Node.js and Express.js (backend).
+- MongoDB Atlas and Mongoose (database).
+- bcrypt (password hashing).
+- JSON Web Token (JWT) (authentication).
+
+**API endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Log in an existing user |
+| GET | `/api/auth/me` | Retrieve the authenticated user's profile |
+
+**Testing:** Registration, login, incorrect password rejection, duplicate email prevention, JWT authentication, and protected profile access were tested successfully.

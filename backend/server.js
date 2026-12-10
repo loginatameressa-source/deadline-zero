@@ -5,6 +5,7 @@ require("dotenv").config();
 
 const connectDB = require("./db");
 const authRoutes = require("./routes/authRoutes");
+const taskRoutes = require("./routes/taskRoutes");
 
 const app = express();
 
@@ -19,6 +20,8 @@ app.get("/api/health", (req, res) => {
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+// Task assignment routes
+app.use("/api/tasks", taskRoutes);
 
 // Connect database and start server
 const PORT = process.env.PORT || 3000;

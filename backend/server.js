@@ -6,6 +6,7 @@ require("dotenv").config();
 const connectDB = require("./db");
 const authRoutes = require("./routes/authRoutes");
 const teamRoutes = require("./routes/teamRoutes");
+const taskRoutes = require("./routes/taskRoutes");
 
 const app = express();
 

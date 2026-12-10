@@ -63,14 +63,6 @@ function App() {
   }
 
   if (user) {
-  return (
-    <div className="auth-container">
-      <div className="auth-card">
-        <h1>DEADLINE ZERO</h1>
-        <h2>Welcome, {user.name}!</h2>
-        <p>You are successfully logged in.</p>
-        <button onClick={handleLogout}>Log Out</button>
-        <TaskAssignment token={localStorage.getItem('token')} />
     return (
       <div className="auth-container">
         <div className="auth-card">
@@ -78,17 +70,17 @@ function App() {
           <h2>Welcome, {user.name}!</h2>
           <p>You are successfully logged in.</p>
           <button onClick={handleLogout}>Log Out</button>
+          <TaskAssignment token={localStorage.getItem('token')} />
           <TeamManagement token={localStorage.getItem('token')} user={user} />
         </div>
       </div>
-    </div>
-  )
-}
+    )
+  }
 
   return (
     <div className="auth-container">
       <div className="auth-card">
-        <h1>DEADLINE ZERO</h1>
+        <h1 id="project-name">DEADLINE ZERO</h1>
         <p className="subtitle">Your goals. Your plan. Your progress.</p>
 
         <h2>{isRegister ? 'Create Account' : 'Welcome Back'}</h2>

@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import './App.css'
+import TaskAssignment from './TaskAssignment'
 import TeamManagement from './TeamManagement'
 
 function App() {
@@ -62,6 +63,14 @@ function App() {
   }
 
   if (user) {
+  return (
+    <div className="auth-container">
+      <div className="auth-card">
+        <h1>DEADLINE ZERO</h1>
+        <h2>Welcome, {user.name}!</h2>
+        <p>You are successfully logged in.</p>
+        <button onClick={handleLogout}>Log Out</button>
+        <TaskAssignment token={localStorage.getItem('token')} />
     return (
       <div className="auth-container">
         <div className="auth-card">
@@ -72,8 +81,9 @@ function App() {
           <TeamManagement token={localStorage.getItem('token')} user={user} />
         </div>
       </div>
-    )
-  }
+    </div>
+  )
+}
 
   return (
     <div className="auth-container">

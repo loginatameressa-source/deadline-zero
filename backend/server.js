@@ -20,6 +20,8 @@ app.get("/api/health", (req, res) => {
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+// Task assignment routes
+app.use("/api/tasks", taskRoutes);
 
 // Team management routes
 app.use("/api/teams", teamRoutes);

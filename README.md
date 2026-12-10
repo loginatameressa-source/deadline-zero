@@ -56,6 +56,7 @@ DEADLINE ZERO is a web-based academic productivity and collaboration platform de
 
 
 
+
 ## 4. Who owns what
 
 
@@ -176,3 +177,66 @@ npm run dev
 ```
 
 The app runs on [the address `npm run dev` prints, e.g. http://localhost:5173].
+
+
+
+
+## 7. Implemented Use Cases
+
+### 7.1 Registration and Login — Fayrouz Yasser (Use Case 1)
+
+**Description:** Implemented user registration and authentication for DEADLINE ZERO.
+
+**Features implemented:**
+- User registration using name, email, and password.
+- Password hashing using bcrypt before storing users in MongoDB.
+- User login using email and password.
+- JWT generation upon successful registration and login.
+- Protected profile endpoint (`GET /api/auth/me`) using JWT authentication.
+- Duplicate email prevention.
+- Invalid login credentials are rejected.
+- User logout through the frontend.
+
+**Technologies used:**
+- React and Vite (frontend).
+- Node.js and Express.js (backend).
+- MongoDB Atlas and Mongoose (database).
+- bcrypt (password hashing).
+- JSON Web Token (JWT) (authentication).
+
+**API endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Log in an existing user |
+| GET | `/api/auth/me` | Retrieve the authenticated user's profile |
+
+**Testing:** Registration, login, incorrect password rejection, duplicate email prevention, JWT authentication, and protected profile access were tested successfully.
+
+### 7.4 Team Management — Zain Elsarky (Use Case 4)
+
+**Description:** Implemented team creation, classmate invitations, team member lists, and invitation statuses for DEADLINE ZERO.
+
+**Features implemented:**
+- Create a team; the creator becomes its first member.
+- Invite classmates to a team by their registered email (only the team creator can invite).
+- Invitations have a status: Pending, Accepted or Rejected.
+- Invited users see their pending invitations and can accept or decline them; accepting adds them to the team's members.
+- A declined user can be invited again.
+- Display every team the user belongs to, with its creator, members, and invitation statuses.
+- Delete a team (only its creator).
+- Every team route is protected with JWT authentication.
+
+**API endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/teams` | List the teams the logged-in user is a member of |
+| POST | `/api/teams` | Create a team |
+| GET | `/api/teams/invitations` | List the logged-in user's pending invitations |
+| POST | `/api/teams/:id/invite` | Invite a classmate by email |
+| PUT | `/api/teams/:id/invitation` | Accept or reject an invitation (`{ "status": "Accepted" }` or `"Rejected"`) |
+| DELETE | `/api/teams/:id` | Delete a team (creator only) |
+
+**Testing:** Team creation, inviting by email, duplicate and unknown-email invitations, accepting and declining invitations, invitation statuses, re-inviting after a decline, creator-only permissions (403), and deleting a team were tested successfully.

@@ -5,7 +5,7 @@ require("dotenv").config();
 
 const connectDB = require("./db");
 const authRoutes = require("./routes/authRoutes");
-const taskRoutes = require("./routes/taskRoutes");
+const teamRoutes = require("./routes/teamRoutes");
 
 const app = express();
 
@@ -22,6 +22,9 @@ app.get("/api/health", (req, res) => {
 app.use("/api/auth", authRoutes);
 // Task assignment routes
 app.use("/api/tasks", taskRoutes);
+
+// Team management routes
+app.use("/api/teams", teamRoutes);
 
 // Connect database and start server
 const PORT = process.env.PORT || 3000;

@@ -1,0 +1,108 @@
+/* Use case 4: Team Management */
+
+.team-section {
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #34445b;
+  text-align: left;
+}
+
+.team-section h2 {
+  text-align: center;
+}
+
+.team-section h3 {
+  margin: 20px 0 10px;
+  color: #75b9ff;
+}
+
+.team-section h4 {
+  margin: 15px 0 5px;
+  color: #aab8ca;
+  font-size: 14px;
+}
+
+.team-section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.team-section li {
+  margin-bottom: 6px;
+}
+
+.team-section form {
+  margin: 15px 0;
+}
+
+.team-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: #101827;
+  border: 1px solid #34445b;
+  border-radius: 12px;
+}
+
+.team-box h3 {
+  margin-top: 0;
+}
+
+.muted {
+  color: #8494a9;
+  font-size: 14px;
+}
+
+.invitation-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.row-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.auth-card .row-buttons button {
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.auth-card button.secondary {
+  background: #45566e;
+}
+
+.auth-card button.danger {
+  width: 100%;
+  background: #b3364a;
+}
+
+.auth-card button.danger:hover {
+  background: #922a3b;
+}
+
+/* Invitation statuses */
+.status {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-pending {
+  background: #5a4a14;
+  color: #ffd76a;
+}
+
+.status-accepted {
+  background: #14503a;
+  color: #75d6a0;
+}
+
+.status-rejected {
+  background: #5a1d27;
+  color: #ff9aa8;
+}

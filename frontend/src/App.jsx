@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import './App.css'
+import TeamManagement from './TeamManagement'
 
 function App() {
   const [isRegister, setIsRegister] = useState(false)
@@ -68,6 +69,7 @@ function App() {
           <h2>Welcome, {user.name}!</h2>
           <p>You are successfully logged in.</p>
           <button onClick={handleLogout}>Log Out</button>
+          <TeamManagement token={localStorage.getItem('token')} user={user} />
         </div>
       </div>
     )

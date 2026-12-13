@@ -2,6 +2,8 @@
 import { useState } from 'react'
 import './App.css'
 import TeamManagement from './TeamManagement'
+import ProgressTracking from './ProgressTracking'
+import TaskManagement from "./TaskManagement";
 
 function App() {
   const [isRegister, setIsRegister] = useState(false)
@@ -62,14 +64,21 @@ function App() {
   }
 
   if (user) {
+    const token = localStorage.getItem('token')
+
     return (
       <div className="auth-container">
         <div className="auth-card">
           <h1>DEADLINE ZERO</h1>
           <h2>Welcome, {user.name}!</h2>
           <p>You are successfully logged in.</p>
+
           <button onClick={handleLogout}>Log Out</button>
-          <TeamManagement token={localStorage.getItem('token')} user={user} />
+
+          <TeamManagement token={token} user={user} />
+          <TaskManagement token={token} />
+
+          <ProgressTracking token={token} />
         </div>
       </div>
     )

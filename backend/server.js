@@ -8,6 +8,7 @@ const authRoutes = require("./routes/authRoutes");
 const teamRoutes = require("./routes/teamRoutes");
 const taskRoutes = require("./routes/taskRoutes");
 const progressRoutes = require("./routes/progressRoutes");
+const missionRoutes = require("./routes/missionRoutes");
 
 const app = express();
 
@@ -25,8 +26,15 @@ app.use("/api/auth", authRoutes);
 
 // Team management routes
 app.use("/api/teams", teamRoutes);
+
+// Task management routes
 app.use("/api/tasks", taskRoutes);
+
+// Progress tracking routes
 app.use("/api/progress", progressRoutes);
+
+// Mission management routes
+app.use("/api/missions", missionRoutes);
 
 // Connect database and start server
 const PORT = process.env.PORT || 3000;

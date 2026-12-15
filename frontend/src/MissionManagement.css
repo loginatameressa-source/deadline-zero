@@ -1,0 +1,87 @@
+.mission-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f8f9fc;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.mission-section h2 {
+  color: #243b64;
+  margin-bottom: 10px;
+}
+
+.mission-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.mission-form input,
+.mission-form textarea,
+.mission-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.mission-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.mission-section button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #243b64;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.mission-section button:hover {
+  background: #36598f;
+}
+
+.mission-message {
+  margin-top: 15px;
+  color: #287a45;
+}
+
+.mission-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+/* Fix mission text visibility */
+.mission-section {
+  color: #243b64;
+}
+
+.mission-section h2,
+.mission-section h3,
+.mission-section p,
+.mission-section label {
+  color: #243b64;
+}
+
+.mission-card {
+  color: #243b64;
+  background: #ffffff;
+}
+
+.mission-card h3,
+.mission-card p {
+  color: #243b64;
+}
+
+.mission-form label {
+  color: #243b64;
+  font-weight: 600;
+}

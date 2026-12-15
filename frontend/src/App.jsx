@@ -3,6 +3,7 @@ import { useState } from 'react'
 import './App.css'
 import TaskAssignment from './TaskAssignment'
 import TeamManagement from './TeamManagement'
+import MissionManagement from './MissionManagement'
 
 function App() {
   const [isRegister, setIsRegister] = useState(false)
@@ -72,6 +73,7 @@ function App() {
           <button onClick={handleLogout}>Log Out</button>
           <TaskAssignment token={localStorage.getItem('token')} />
           <TeamManagement token={localStorage.getItem('token')} user={user} />
+          <MissionManagement token={localStorage.getItem('token')} />
         </div>
       </div>
     )

@@ -4,6 +4,8 @@ import './App.css'
 import TaskAssignment from './TaskAssignment'
 import TeamManagement from './TeamManagement'
 import MissionManagement from './MissionManagement'
+import ProgressTracking from './ProgressTracking'
+import TaskManagement from "./TaskManagement";
 
 function App() {
   const [isRegister, setIsRegister] = useState(false)
@@ -64,16 +66,23 @@ function App() {
   }
 
   if (user) {
+    const token = localStorage.getItem('token')
+
     return (
       <div className="auth-container">
         <div className="auth-card">
           <h1>DEADLINE ZERO</h1>
           <h2>Welcome, {user.name}!</h2>
           <p>You are successfully logged in.</p>
+
           <button onClick={handleLogout}>Log Out</button>
+
           <TaskAssignment token={localStorage.getItem('token')} />
-          <TeamManagement token={localStorage.getItem('token')} user={user} />
+          <TeamManagement token={token} user={user} />
           <MissionManagement token={localStorage.getItem('token')} />
+          <TaskManagement token={token} />
+
+          <ProgressTracking token={token} />
         </div>
       </div>
     )

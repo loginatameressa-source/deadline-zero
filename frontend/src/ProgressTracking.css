@@ -1,0 +1,70 @@
+
+.progress-container {
+  margin: 30px 0;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.progress-container h2 {
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.progress-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 18px;
+}
+
+.progress-card {
+  padding: 22px;
+  background: #f3f6fa;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.progress-card h3 {
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 16px;
+}
+
+.progress-card p {
+  margin: 0;
+  color: #2563eb;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.overall-progress {
+  margin-top: 30px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 18px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.overall-progress p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .progress-container {
+    padding: 16px;
+  }
+}

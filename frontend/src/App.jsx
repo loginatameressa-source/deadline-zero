@@ -3,6 +3,7 @@ import { useState } from 'react'
 import './App.css'
 import TaskAssignment from './TaskAssignment'
 import TeamManagement from './TeamManagement'
+import MissionManagement from './MissionManagement'
 import ProgressTracking from './ProgressTracking'
 import TaskManagement from "./TaskManagement";
 
@@ -78,6 +79,7 @@ function App() {
 
           <TaskAssignment token={localStorage.getItem('token')} />
           <TeamManagement token={token} user={user} />
+          <MissionManagement token={localStorage.getItem('token')} />
           <TaskManagement token={token} />
 
           <ProgressTracking token={token} />
